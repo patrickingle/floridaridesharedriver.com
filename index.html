@@ -63,6 +63,27 @@
 		    <button id="launch-trivia-app" class="w3-button w3-block w3-green" style="display:none;">Play Trivia and Get a Backseat Driver's License</button>
 		    <br/>
 		</div>
+		<div id="external-links-disclaimer-dialog" class="w3-modal">
+			<div class="w3-modal-content">
+				<div class="w3-container w3-white">
+					<h2 class="w3-blue">External Links Disclaimer</h2>
+					<p>This website may contain links to third-party websites, products, services, news articles, books, applications, and other resources that are not owned, operated, or controlled by PRESSPAGE ENTERTAINMENT INC.</p>
+					<p>These links are provided solely for the convenience of visitors and for informational purposes. The inclusion of any link does not constitute or imply endorsement, approval, recommendation, partnership, or sponsorship by PRESSPAGE ENTERTAINMENT INC of any third-party website, organization, product, service, or content.</p>
+					<p>PRESSPAGE ENTERTAINMENT INC has no control over and assumes no responsibility for:</p>
+					<ul class="w3-ul">
+						<li>The content, accuracy, completeness, or availability of third-party websites;</li>
+						<li>The products or services offered by third parties;</li>
+						<li>The privacy practices, terms of use, or security policies of third-party websites;</li>
+						<li>Any damages, losses, or claims arising from the use of third-party websites, products, or services.</li>
+					</ul>
+					<p>Visitors who choose to access third-party websites do so at their own risk and should review the applicable terms, conditions, and privacy policies of those websites before providing information or conducting transactions.</p>
+					<p>References to companies, products, services, websites, books, applications, or organizations are provided for informational purposes only and do not constitute professional, financial, legal, tax, investment, or business advice.</p>
+					<p>PRESSPAGE ENTERTAINMENT INC makes no representations or warranties regarding any third-party content and expressly disclaims all liability arising from the use of or reliance upon any third-party website or resource linked from this website.</p>
+					<p>Last Updated: December 13, 2026</p>
+					<button class="w3-button w3-block w3-black" onclick="document.getElementById('external-links-disclaimer-dialog').style.display='none';">OK</button>
+				</div>
+			</div>
+		</div>
 		<div class="footer w3-container">
 			<!-- Accessible footer -->
 			<div class="w3-container w3-dark-grey w3-padding-16" role="contentinfo" aria-label="Website footer">
@@ -79,6 +100,7 @@
 							accessibility@presspage-entertainment.biz </a>
 						. We welcome feedback as we continue enhancing accessibility for all users. 
 					</p> 
+					<a href="#" onclick="document.getElementById('external-links-disclaimer-dialog').style.display='block';">External links disclaimer</a>
 				</div> 
 			</div>
 		</div>
